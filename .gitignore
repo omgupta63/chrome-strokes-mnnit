@@ -1,0 +1,18 @@
+# Python bytecode & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Arduino build artifacts
+build/
+*.hex
+*.elf
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
