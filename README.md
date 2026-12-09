@@ -10,7 +10,7 @@ An autonomous, vision-guided 2WD differential-drive robot built to decode an inp
 
 | 1. Input Pattern | 2. OpenCV Solved Topology | 3. Winning Arena Trace |
 | :---: | :---: | :---: |
-| ![Input Pattern](assets/input_pattern.png) | ![Solved Overlay](assets/solved_overlay.png) | ![Arena Result](assets/arena_result.jpg) |
+| ![Input Pattern](assets/input_pattern.png) | ![Solved Overlay](assets/solved_overlay.png) | 
 
 *(Upload your three images into the `assets/` folder with these filenames so they render automatically above.)*
 
